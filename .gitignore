@@ -1,0 +1,25 @@
+# Dependencies
+frontend/matira-ui/node_modules/
+
+# Backend secrets
+backend/client_secret.json
+backend/token.json
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Build
+frontend/matira-ui/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/settings.local.json
